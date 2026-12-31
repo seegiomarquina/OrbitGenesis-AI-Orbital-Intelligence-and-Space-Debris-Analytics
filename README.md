@@ -4,7 +4,7 @@
 ![Python](https://img.shields.io/badge/Python-3.x-blue)
 ![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-red)
 ![Research](https://img.shields.io/badge/Domain-Aerospace-purple)
-![Day](https://img.shields.io/badge/Challenge-Day%2052-green)
+
 
 ## Overview
 
